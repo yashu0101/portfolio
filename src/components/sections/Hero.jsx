@@ -162,7 +162,7 @@ export default function Hero() {
                 asChild
                 className="text-base px-8 border-primary/30 hover:bg-primary/5"
               >
-                <a href={`${import.meta.env.BASE_URL}resume.pdf`} download="Yash_Chavan_Resume.pdf">
+                <a href={`${import.meta.env.BASE_URL}resume.pdf`} download="Yash_Chavan_Resume.pdf" target="_blank" rel="noopener noreferrer">
                   <Download className="h-4 w-4 mr-2" />
                   Resume
                 </a>
