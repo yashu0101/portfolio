@@ -23,7 +23,7 @@ export default function ScrollToTop() {
           whileHover={{ scale: 1.15 }}
           whileTap={{ scale: 0.9 }}
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-8 right-8 z-50 w-12 h-12 rounded-full bg-gradient-to-r from-primary to-purple-500 text-white shadow-lg flex items-center justify-center cursor-pointer pulse-glow"
+          className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 lg:bottom-8 lg:right-8 z-50 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-r from-primary to-purple-500 text-white shadow-lg flex items-center justify-center cursor-pointer pulse-glow"
         >
           <ArrowUp className="h-5 w-5" />
         </motion.button>

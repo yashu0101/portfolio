@@ -15,7 +15,7 @@ export default function TechMarquee() {
         {[...techStack, ...techStack].map((tech, i) => (
           <span
             key={i}
-            className="text-sm font-semibold text-muted-foreground/50 whitespace-nowrap flex items-center gap-2 select-none"
+            className="text-xs sm:text-sm font-semibold text-muted-foreground/50 whitespace-nowrap flex items-center gap-2 select-none"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-primary/30" />
             {tech}

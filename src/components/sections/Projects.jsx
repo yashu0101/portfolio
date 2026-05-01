@@ -128,7 +128,7 @@ export default function Projects() {
           subtitle="Production applications I've built and contributed to"
         />
 
-        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-7">
           {projects.map((project) => (
             <StaggerItem key={project.title}>
               <motion.div

@@ -76,7 +76,7 @@ export default function Contact() {
           <ScaleIn>
             <Card className="mb-10 overflow-hidden relative">
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 via-purple-500/5 to-pink-500/5" />
-              <CardContent className="relative py-10 text-center">
+              <CardContent className="relative py-6 sm:py-8 lg:py-10 text-center">
                 <motion.div
                   animate={{ y: [0, -5, 0] }}
                   transition={{ duration: 3, repeat: Infinity }}
@@ -104,7 +104,7 @@ export default function Contact() {
           </ScaleIn>
 
           {/* Contact cards */}
-          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
+          <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 mb-10">
             {/* Phone card with both numbers */}
             <StaggerItem>
               <motion.div whileHover={{ y: -5, scale: 1.02 }} transition={{ duration: 0.3 }}>
@@ -122,7 +122,7 @@ export default function Contact() {
                     <div className="space-y-3 ml-1">
                       {phoneNumbers.map((phone) => (
                         <div key={phone.value} className="flex items-center justify-between">
-                          <span className="text-sm font-semibold">{phone.value}</span>
+                          <span className="text-xs sm:text-sm font-semibold">{phone.value}</span>
                           <div className="flex items-center gap-2">
                             {phone.actions.map((action) => (
                               <motion.a

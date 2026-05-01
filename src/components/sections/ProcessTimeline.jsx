@@ -58,7 +58,7 @@ export default function ProcessTimeline() {
           {/* Connecting line */}
           <div className="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent hidden lg:block" />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5 lg:gap-6">
             {steps.map((step, i) => (
               <FadeIn key={step.step} delay={i * 0.12}>
                 <motion.div

@@ -55,7 +55,7 @@ export default function Services() {
           subtitle="End-to-end development services — from architecture to deployment"
         />
 
-        <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
           {services.map((service) => (
             <StaggerItem key={service.title}>
               <motion.div
